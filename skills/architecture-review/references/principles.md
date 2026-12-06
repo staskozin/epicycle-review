@@ -1,6 +1,16 @@
 # Методология и примеры
 
-Two conceptual inspirations: Nolan Lawson's discussion of epicycles in AI coding and Ilya Birman's Telegram essay «Баги из-за плохого устройства кода и объяснительное программирование» (the latter supplied in the conversation on which this plugin is based). The examples here are illustrative reconstructions, not claims about actual Apple source code. This is not an endorsement by either author.
+Three conceptual inspirations: Peter Naur's *Programming as Theory Building*, Nolan Lawson's discussion of epicycles in AI coding and Ilya Birman's Telegram essay «Баги из-за плохого устройства кода и объяснительное программирование» (the latter supplied in the conversation on which this plugin is based). The examples here are illustrative reconstructions, not claims about actual Apple source code. This is not an endorsement by the authors.
+
+## Programming as theory building
+
+Peter Naur, *Programming as Theory Building* (1985), argues that the primary intellectual work of programming is developing a theory of the problem and its computerized solution. A programmer who possesses that theory can explain the mapping between the world and program, justify its design, and respond constructively to new demands. In his compiler example, a second team with the source and documentation proposed extensions that complicated the structure, whereas the original team could suggest solutions that fit it.
+
+Two functionally equivalent modifications can differ radically in how naturally they fit the underlying theory. This is a useful diagnostic for epicycles: determine whether a change restores, extends or revises the theory, or merely compensates for a mismatch. A coherent existing theory should not be replaced just because a reviewer can imagine another one.
+
+Naur also emphasizes that a theory includes tacit human knowledge and cannot be fully conveyed through program text and documentation. A program may keep running after the team that understands it has dispersed; its loss of viability becomes apparent when modifications are needed. Treat a reviewer's reconstruction as a fallible working model, and help the maintainer understand and challenge it. Do not claim that an agent possesses the original theory merely because it has read the code.
+
+Applied to AI-assisted review (our interpretation, not a claim by Naur about AI): the aim is to leave the human better able to explain and evolve the system, not merely to generate a correct-looking patch. Tests remain necessary evidence where appropriate. Document the purpose, reasoning and invariants when that helps transmit the theory rather than trying to exhaustively encode tacit knowledge.
 
 ## Example: paused stopwatch and power-saving display
 

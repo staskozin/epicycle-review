@@ -6,6 +6,8 @@ An architectural code-review skill for ChatGPT, Codex and other agents that supp
 
 The goal is not to eliminate conditionals or maximize abstraction. It is to identify the rule or invariant that makes a whole class of defects possible, then propose the smallest justified change to the model. Tests verify the implementation; they do not replace an explanation of the root cause.
 
+Following Peter Naur's theory-building view, the review first reconstructs a provisional theory of the relevant program: its purpose, domain rules, rationale and ownership. It distinguishes implementation defects from failures of the model, and asks whether changes fit or revise that theory rather than patching symptoms. Source and tests cannot fully recover the maintainers' tacit understanding; uncertain assumptions are made explicit.
+
 The review is read-only by default and prioritizes evidence-backed findings, explicit assumptions, concrete failure scenarios and behavior-preserving refactoring plans.
 
 ## Usage
@@ -30,7 +32,8 @@ This repository holds the plugin source. Changes to the repository must be packa
 
 ## Inspiration
 
+- Peter Naur, *Programming as Theory Building* (1985).
 - Nolan Lawson, [You can just choose how many bugs you want now](https://nolanlawson.com/2026/08/16/you-can-just-choose-how-many-bugs-you-want-now/).
 - Ilya Birman, «Баги из-за плохого устройства кода и объяснительное программирование» (Telegram essay).
 
-This is an independent project, not endorsed by either author.
+This is an independent project, not endorsed by the authors.
