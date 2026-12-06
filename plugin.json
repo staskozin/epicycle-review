@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Stanislav Kozin"
+  },
+  "description": "Architectural code review that detects patch-driven complexity, misplaced responsibilities and broken domain abstractions, then proposes minimal explanatory refactoring.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Проведи архитектурное ревью этого проекта. Найди эпициклы и предложи рефакторинг.",
+          "Проверь этот PR: устраняет ли он причины багов или добавляет заплатки?",
+          "Объясни, какая модель здесь сделала возможным баг, и предложи более простую."
+        ],
+        "developerName": "Stanislav Kozin",
+        "displayName": "Epicycle Review",
+        "logo": "./assets/icon.svg",
+        "longDescription": "Находит эпициклы, заплатки и нарушения границ ответственности. Объясняет причину сложности, предлагает более естественную модель и проверяемый план рефакторинга без лишних абстракций.",
+        "shortDescription": "Ревью архитектуры кода"
+      }
+    }
+  },
+  "keywords": [
+    "code-review",
+    "refactoring",
+    "architecture",
+    "technical-debt",
+    "epicycles"
+  ],
+  "name": "epicycle-review",
+  "version": "0.1.1",
+  "repository": "https://github.com/staskozin/epicycle-review"
+}
