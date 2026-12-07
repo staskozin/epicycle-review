@@ -17,7 +17,7 @@
     "shortDescription": "Ревью архитектуры кода"
   },
   "name": "epicycle-review",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Architectural code review that detects patch-driven complexity, misplaced responsibilities and broken domain abstractions, then proposes minimal explanatory refactoring.",
   "author": {
     "name": "Stanislav Kozin"

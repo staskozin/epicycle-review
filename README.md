@@ -8,6 +8,8 @@ The goal is not to eliminate conditionals or maximize abstraction. It is to iden
 
 Following Peter Naur's theory-building view, the review first reconstructs a provisional theory of the relevant program: its purpose, domain rules, rationale and ownership. It distinguishes implementation defects from failures of the model, and asks whether changes fit or revise that theory rather than patching symptoms. Source and tests cannot fully recover the maintainers' tacit understanding; uncertain assumptions are made explicit.
 
+If the available evidence leaves a question that could change the diagnosis or the proposed fix, the reviewer asks what behavior you intend and waits for your reply before reporting findings. Otherwise the review proceeds directly. In a single-pass review, unresolved assumptions and their consequences are stated explicitly.
+
 The review is read-only by default and prioritizes evidence-backed findings, explicit assumptions, concrete failure scenarios and behavior-preserving refactoring plans.
 
 ## Usage
